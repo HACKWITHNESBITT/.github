@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![langflow Screenshot](images/preview.png)
+
 We are [Langflow](https://www.langflow.org/), a team of developers aiming to create custom data solutions powered by state-of-the-art technologies, with pipelines that start from experimentation all the way up to deployment.
 
 You can also follow us on our social media platforms.
